@@ -1,0 +1,10 @@
+{
+  "name": "dhanaraj-devops-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dhanaraj V's DevOps engineering portfolio",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs"
+  }
+}
